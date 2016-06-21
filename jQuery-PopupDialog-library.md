@@ -1,4 +1,4 @@
-<p>Recently when we were working with HTML5 Document Viewer component we came across the need to display status messages such as error, information, success, progress, etc. without disturbing the flow and without adding any additional controls onto the viewer component itself. 
+<p>Recently when we were working with [HTML5 Document Viewer ](http://www.gnostice.com/nl_article.asp?id=286) component we came across the need to display status messages such as error, information, success, progress, etc. without disturbing the flow and without adding any additional controls onto the viewer component itself. 
 We analysed various possibilities and come up with this model where we can keep the look and feel same across all the sub-modules of HTML5 viewer. We also thought of making it a general purpose reusable jQuery library so that anyone can make use of it in their web applications.</p>
 
 <p>PopupDialog library supports the following 5 types of message dialog boxes:</p>
