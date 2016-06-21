@@ -42,7 +42,7 @@ setTimeout(function () {warningMessageBox.hide()}, 1000);
 </pre>  
 
 
-<p>You can execute and see the PopupDialog library live on:  <a href=" https://jsfiddle.net/Shivaranjini/p45y0pg8/" target="_blank">JSFiddle</a></p>
+<p>You can execute and see the PopupDialog library live on: [JSFiddle]( https://jsfiddle.net/Shivaranjini/p45y0pg8/)</a></p>
 
-<p> You can download the source from <a href="https://github.com/Gnostice/PopupDialog" target="_blank">GitHub</a> repo.</p>
+
 
